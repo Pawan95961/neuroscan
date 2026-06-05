@@ -1,0 +1,4 @@
+neuroscan.db
+neuroscan
+__pycache__/
+*.pyc
